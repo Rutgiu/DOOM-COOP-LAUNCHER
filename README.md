@@ -69,4 +69,14 @@ Copyright (c) 2026 DOOM CO-OP LAUNCHER.
 
 All Rights Reserved.
 
-No permission
+No permission is granted to redistribute, modify, or commercially exploit this software or its source code without prior written authorization from the copyright holder.
+
+## Disclaimer
+
+DOOM CO-OP LAUNCHER is an independent community project. It is not affiliated with, endorsed by, or officially associated with id Software, Zandronum, or Radmin.
+
+DOOM is a trademark of its respective owners.
+
+---
+
+**Made for DOOM multiplayer. Built for CO-OP.**
