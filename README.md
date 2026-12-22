@@ -10,7 +10,7 @@ An independent launcher designed to make multiplayer gaming across supported DOO
 
 ## Current Version
 
-**v0.2.0 — Pre-Alpha**
+**v0.2.1.1 — Pre-Alpha**
 
 DOOM CO-OP LAUNCHER is currently in active development. Features may change, and bugs or unexpected behavior may occur.
 
