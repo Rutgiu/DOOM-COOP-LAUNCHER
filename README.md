@@ -2,157 +2,90 @@
 
 **Zandronum CO-OP Launcher**
 
-An independent launcher designed to make DOOM multiplayer easier and more convenient. Host or join CO-OP sessions, configure game files, manage modifications, and play with friends.
+**EN:** An independent launcher designed to make multiplayer gaming across supported DOOM games easier and more convenient. Host or join CO-OP sessions, configure game files, manage modifications, and play with friends.
+
+**RU:** Независимый лаунчер, созданный для удобной многопользовательской игры в поддерживаемые игры серии DOOM. Создавайте собственные CO-OP-серверы, подключайтесь к другим игрокам, настраивайте игровые файлы, управляйте модификациями и играйте с друзьями.
 
 ---
 
-## Current Version
+## Current Version / Текущая версия
 
-**v0.2.1.1 — Pre-Alpha**
+**v0.2.0 — Pre-Alpha**
 
-DOOM CO-OP LAUNCHER is currently in active development. Features may change, and bugs or unexpected behavior may occur.
+**EN:** DOOM CO-OP LAUNCHER is currently in active development. Features may change, and bugs or unexpected behavior may occur.
+
+**RU:** DOOM CO-OP LAUNCHER находится на стадии активной разработки. Функции могут изменяться, возможны ошибки и нестабильная работа.
 
 ---
 
-## Zandronum Engine Compatibility
+## Supported Games / Поддерживаемые игры
 
-DOOM CO-OP LAUNCHER is designed to support multiple Zandronum engine versions.
+**EN:** DOOM CO-OP LAUNCHER is designed to support games and IWAD files compatible with the Zandronum engine.
 
-Three engine versions are planned for integration:
+**RU:** DOOM CO-OP LAUNCHER предназначен для поддержки игр и IWAD-файлов, совместимых с движком Zandronum.
 
-| Engine | Version | Intended Usage |
+### Supported IWADs / Поддерживаемые IWAD
+
+Examples of supported games include / Примеры поддерживаемых игр:
+
+- **DOOM** — Ultimate DOOM (`DOOM.WAD`)
+- **DOOM II: Hell on Earth** (`DOOM2.WAD`)
+- **Final DOOM: TNT — Evilution** (`TNT.WAD`)
+- **Final DOOM: The Plutonia Experiment** (`PLUTONIA.WAD`)
+- Other compatible IWAD-based games and projects.
+
+**EN:** Actual compatibility depends on the selected Zandronum version, game resources, and modifications.
+
+**RU:** Фактическая совместимость зависит от выбранной версии Zandronum, игровых ресурсов и используемых модификаций.
+
+**EN:** The launcher does not include copyrighted game files. Users must provide their own legally obtained IWAD files.
+
+**RU:** Лаунчер не распространяет игровые файлы, защищённые авторским правом. Пользователи должны самостоятельно предоставить собственные законно полученные IWAD-файлы.
+
+---
+
+## Zandronum Engine Compatibility / Совместимость с Zandronum
+
+**EN:** DOOM CO-OP LAUNCHER is designed to support multiple Zandronum engine versions, allowing users to select the most suitable version for their game configuration.
+
+**RU:** DOOM CO-OP LAUNCHER разрабатывается с поддержкой нескольких версий движка Zandronum, позволяя выбирать наиболее подходящую версию для конкретной игровой конфигурации.
+
+### Engine Versions / Версии движка
+
+| Engine / Движок | Version / Версия | Intended Usage / Назначение |
 |---|---|---|
-| Latest | `3.2.1` (Build `250804-2140`) | Vanilla DOOM and unmodded gameplay |
-| Legacy | `2.1.2-r150718-1029M` | Legacy compatibility and alternative configurations |
-| Recommended for Mods | `3.0-alpha-r1704164-710` | Modded gameplay and complex mod combinations |
+| Latest | `3.2.1` Build `250804-2140` | Vanilla DOOM / Игра без модов |
+| Legacy | `2.1.2-r150718-1029M` | Legacy compatibility / Совместимость со старыми конфигурациями |
+| Recommended for Mods | `3.0-alpha-r1704164-710` | Modded gameplay / Игра с модификациями |
 
-### Recommended Engine for Modded Gameplay
+### Recommended Engine for Mods / Рекомендуемый движок для модов
 
-`Zandronum 3.0-alpha-r1704164-710`
+**Zandronum 3.0-alpha-r1704164-710**
 
-This build has been successfully tested with a modded DOOM configuration, including multiplayer gameplay.
+**EN:** This particular build has been successfully tested with a modded DOOM configuration and multiplayer gameplay. It demonstrated good compatibility with the tested modifications and correctly played music included in mods.
 
-In the tested configuration, it demonstrated good compatibility with modifications and correctly played music included in mods.
+Some mod combinations may behave differently across Zandronum versions. A newer engine version is not necessarily the best choice for every modded setup.
 
-Some mod combinations may behave differently across Zandronum versions. Newer engine versions are not necessarily the best choice for every modded setup.
+**RU:** Эта конкретная сборка успешно протестирована с модифицированной конфигурацией DOOM и в сетевой игре. Она показала хорошую совместимость с проверенными модификациями и корректно воспроизводила музыку, включённую в моды.
 
-### Engine Selection System
+Некоторые комбинации модификаций могут вести себя по-разному в различных версиях Zandronum. Более новая версия движка не всегда является лучшим выбором для модифицированной сборки.
 
-**Planned Feature — Smart Engine Manager**
+### Smart Engine Manager / Умный выбор движка
 
-DOOM CO-OP LAUNCHER is planned to include automatic engine selection:
+**Planned Feature / Запланированная функция**
+
+**EN:** DOOM CO-OP LAUNCHER is planned to include an automatic engine selection system.
+
+**RU:** В DOOM CO-OP LAUNCHER планируется внедрение системы автоматического выбора версии движка.
+
+Planned behavior / Планируемая логика:
 
 - **With modifications:** Automatically select Zandronum 3.0 Alpha.
 - **Without modifications:** Automatically select Zandronum 3.2.1.
 - **Legacy compatibility:** Allow manual selection of Zandronum 2.1.2.
-- **Manual override:** Allow users to choose their preferred engine regardless of the automatic recommendation.
+- **Manual override:** Allow users to select any available engine version.
+- **Server compatibility:** Consider server engine compatibility when joining multiplayer sessions.
 
-The launcher will also be designed to check engine availability and consider multiplayer server compatibility before launching.
-
-*Note: Automatic engine selection is planned and is not yet confirmed as an implemented feature.*
-
----
-
-## Features
-
-- **Host CO-OP** — Create your own multiplayer server.
-- **Join CO-OP** — Connect to an existing multiplayer server.
-- **Zandronum Integration** — Multiplayer functionality powered by Zandronum.
-- **Radmin VPN Support** — Network connectivity for playing with friends.
-- **WAD / PK3 Validation** — Check required game files and modifications.
-- **Mod Configuration** — Manage game files and loading order.
-- **Custom Settings** — Configure your multiplayer experience.
-
----
-
-## Planned Features
-
-- **Smart Engine Manager** — Automatically select the most suitable Zandronum version.
-- **Multi-Version Engine Support** — Manage three Zandronum versions.
-- **Compatibility Assistant** — Help identify potential mod and engine compatibility problems.
-- **Advanced Server Browser** — Discover and manage multiplayer sessions.
-- **Quick Match** — Find other players and connect to multiplayer sessions.
-- **Discord Rich Presence** — Display DOOM multiplayer activity.
-- **Steam Integration** — Potential Steam presence and integration.
-- **Advanced Server Configuration** — More control over CO-OP gameplay and server settings.
-
-Planned features are subject to change and may not be available in the current release.
-
----
-
-## Requirements
-
-- Windows
-- DOOM II IWAD (`DOOM2.WAD`)
-- Compatible Zandronum engine version
-- Radmin VPN (when using VPN multiplayer)
-- Required game files and modifications
-
-The engine versions listed above are intended for future multi-version integration. Actual support depends on the installed launcher release.
-
----
-
-## Installation
-
-1. Download the latest version from the [Releases](../../releases) page.
-2. Extract the downloaded archive.
-3. Configure the path to `zandronum.exe`.
-4. Select your `DOOM2.WAD` file.
-5. Configure your mods and network settings.
-6. Launch DOOM CO-OP LAUNCHER.
-
----
-
-## Multiplayer Guide
-
-### Hosting a Game
-
-1. Open DOOM CO-OP LAUNCHER.
-2. Configure your game files.
-3. Select **Host CO-OP**.
-4. Start your server.
-5. Share your connection details with your friends.
-
-### Joining a Game
-
-1. Connect to the host's network using Radmin VPN, if required.
-2. Open DOOM CO-OP LAUNCHER.
-3. Select **Join CO-OP**.
-4. Enter the server address and port.
-5. Connect and enjoy the game!
-
----
-
-## Development Status
-
-DOOM CO-OP LAUNCHER is currently in the **Pre-Alpha** stage.
-
-The project is actively developed. New features, improvements, compatibility updates, and bug fixes are planned.
-
-Multiplayer functionality has been successfully tested between two separate computers.
-
-Bug reports, suggestions, and contributions are welcome.
-
-All proposed changes are subject to review and approval by the project owner.
-
----
-
-## License & Copyright
-
-Copyright (c) 2026 DOOM CO-OP LAUNCHER.
-
-All Rights Reserved.
-
-No permission is granted to redistribute, modify, or commercially exploit this software or its source code without prior written authorization from the copyright holder.
-
----
-
-## Disclaimer
-
-DOOM CO-OP LAUNCHER is an independent community project. It is not affiliated with, endorsed by, or officially associated with id Software, Zandronum, or Radmin.
-
-DOOM is a trademark of its respective owners.
-
----
-
-**Made for DOOM multiplayer. Built for CO-OP.**
+- **С модификациями:** автоматически выбирать Zandronum 3.0 Alpha.
+- **Без модификаций:** автоматически выбирать Zandronum 3.2.1.
+-
