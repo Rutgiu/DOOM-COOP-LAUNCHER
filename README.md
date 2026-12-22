@@ -12,19 +12,44 @@ An independent launcher designed to make DOOM multiplayer easier and more conven
 
 DOOM CO-OP LAUNCHER is currently in active development. Features may change, and bugs or unexpected behavior may occur.
 
-## Compatibility
+---
 
-**Currently supported Zandronum version:**
+## Zandronum Engine Compatibility
 
-`Zandronum 3.0-alpha @ 170416-0710`
+DOOM CO-OP LAUNCHER is designed to support multiple Zandronum engine versions.
 
-**Important compatibility notice:**
+Three engine versions are planned for integration:
 
-At this stage, DOOM CO-OP LAUNCHER is designed to work specifically with the Zandronum version listed above.
+| Engine | Version | Intended Usage |
+|---|---|---|
+| Latest | `3.2.1` (Build `250804-2140`) | Vanilla DOOM and unmodded gameplay |
+| Legacy | `2.1.2-r150718-1029M` | Legacy compatibility and alternative configurations |
+| Recommended for Mods | `3.0-alpha-r1704164-710` | Modded gameplay and complex mod combinations |
 
-Other Zandronum versions have not been confirmed as compatible and are not officially supported at this time.
+### Recommended Engine for Modded Gameplay
 
-Compatibility with additional versions may be introduced in future releases.
+`Zandronum 3.0-alpha-r1704164-710`
+
+This build has been successfully tested with a modded DOOM configuration, including multiplayer gameplay.
+
+In the tested configuration, it demonstrated good compatibility with modifications and correctly played music included in mods.
+
+Some mod combinations may behave differently across Zandronum versions. Newer engine versions are not necessarily the best choice for every modded setup.
+
+### Engine Selection System
+
+**Planned Feature — Smart Engine Manager**
+
+DOOM CO-OP LAUNCHER is planned to include automatic engine selection:
+
+- **With modifications:** Automatically select Zandronum 3.0 Alpha.
+- **Without modifications:** Automatically select Zandronum 3.2.1.
+- **Legacy compatibility:** Allow manual selection of Zandronum 2.1.2.
+- **Manual override:** Allow users to choose their preferred engine regardless of the automatic recommendation.
+
+The launcher will also be designed to check engine availability and consider multiplayer server compatibility before launching.
+
+*Note: Automatic engine selection is planned and is not yet confirmed as an implemented feature.*
 
 ---
 
@@ -40,13 +65,30 @@ Compatibility with additional versions may be introduced in future releases.
 
 ---
 
+## Planned Features
+
+- **Smart Engine Manager** — Automatically select the most suitable Zandronum version.
+- **Multi-Version Engine Support** — Manage three Zandronum versions.
+- **Compatibility Assistant** — Help identify potential mod and engine compatibility problems.
+- **Advanced Server Browser** — Discover and manage multiplayer sessions.
+- **Quick Match** — Find other players and connect to multiplayer sessions.
+- **Discord Rich Presence** — Display DOOM multiplayer activity.
+- **Steam Integration** — Potential Steam presence and integration.
+- **Advanced Server Configuration** — More control over CO-OP gameplay and server settings.
+
+Planned features are subject to change and may not be available in the current release.
+
+---
+
 ## Requirements
 
 - Windows
-- Zandronum `3.0-alpha @ 170416-0710`
 - DOOM II IWAD (`DOOM2.WAD`)
+- Compatible Zandronum engine version
 - Radmin VPN (when using VPN multiplayer)
 - Required game files and modifications
+
+The engine versions listed above are intended for future multi-version integration. Actual support depends on the installed launcher release.
 
 ---
 
@@ -86,6 +128,8 @@ Compatibility with additional versions may be introduced in future releases.
 DOOM CO-OP LAUNCHER is currently in the **Pre-Alpha** stage.
 
 The project is actively developed. New features, improvements, compatibility updates, and bug fixes are planned.
+
+Multiplayer functionality has been successfully tested between two separate computers.
 
 Bug reports, suggestions, and contributions are welcome.
 
