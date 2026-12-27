@@ -105,7 +105,7 @@ DOOM CO-OP LAUNCHER разрабатывается с поддержкой не�
 - Windows
 - Поддерживаемый IWAD-файл DOOM (например, `DOOM.WAD`, `DOOM2.WAD`, `TNT.WAD` или `PLUTONIA.WAD`)
 - Совместимая версия движка Zandronum
-- Radmin VPN (для сетевой игры через VPN)
+- Radmin VPN (для сетевой игры через Local Network)
 - Необходимые игровые файлы и модификации
 
 ---
